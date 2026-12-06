@@ -1,0 +1,7 @@
+{
+  "name": "friday-ship-lie-off",
+  "version": "1.0.0",
+  "description": "The most convincing lie a developer tells themselves right before shipping on a Friday.",
+  "license": "MIT",
+  "type": "module"
+}
